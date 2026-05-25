@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bqhf8qrgasj38"]
+
+[ext_resource type="Texture2D" uid="uid://ckc5qovtujo7b" path="res://bullet.png" id="1_v7oki"]
+[ext_resource type="Script" uid="uid://c3uud12orp6ba" path="res://bullet.gd" id="1_v8qja"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v7oki"]
+size = Vector2(9.25, 17)
+
+[node name="bullet" type="Area2D" unique_id=169252405]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_v8qja")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1005274760]
+position = Vector2(2, -40)
+texture = ExtResource("1_v7oki")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1469605595]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=991054250]
+position = Vector2(1, 17)
+texture = ExtResource("1_v7oki")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=55660217]
+position = Vector2(1, -43)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1777815062]
+position = Vector2(1.0000076, -2.0000002)
+scale = Vector2(0.975, 1)
+texture = ExtResource("1_v7oki")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=422803290]
+position = Vector2(1, 13)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1608530644]
+position = Vector2(1, -21)
+texture = ExtResource("1_v7oki")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=353433827]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=438097907]
+position = Vector2(1, -57)
+texture = ExtResource("1_v7oki")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="." unique_id=49844581]
+position = Vector2(1, -61)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="." unique_id=1637472159]
+position = Vector2(0, -25)
+shape = SubResource("RectangleShape2D_v7oki")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

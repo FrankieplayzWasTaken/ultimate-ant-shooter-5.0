@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bw4yeqwvp4huj"]
+
+[ext_resource type="Texture2D" uid="uid://b2brqgks65gk8" path="res://alienplane.png" id="1_816kv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0cgv7"]
+size = Vector2(23, 25)
+
+[node name="Alien" type="Area2D" unique_id=1900813931 groups=["aliens"]]
+collision_layer = 2
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1367992964]
+texture = ExtResource("1_816kv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=877495000]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_0cgv7")

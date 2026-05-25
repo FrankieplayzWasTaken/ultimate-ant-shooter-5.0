@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b1dxes2wey1lh"]
+
+[ext_resource type="Texture2D" uid="uid://b2qcmak3vsnrt" path="res://ebullet.png" id="1_1xapl"]
+[ext_resource type="Script" uid="uid://c4qkor43r8865" path="res://enemy_bullet.gd" id="1_gl7bs"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gl7bs"]
+radius = 8.0
+
+[node name="EnemyBullet" type="Area2D" unique_id=1769146068 groups=["enemy_bullet"]]
+script = ExtResource("1_gl7bs")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1161054869]
+texture = ExtResource("1_1xapl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=834321459]
+shape = SubResource("CircleShape2D_gl7bs")
+
+[node name="TrackingTimer" type="Timer" parent="." unique_id=1859296051]
+wait_time = 0.3
+one_shot = true
+autostart = true

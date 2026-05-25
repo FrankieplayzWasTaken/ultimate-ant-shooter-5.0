@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dg5531guu5pi6"]
+
+[ext_resource type="Script" uid="uid://gpae7vsr4t07" path="res://player_explosion.gd" id="1_7unj2"]
+
+[sub_resource type="Gradient" id="Gradient_44pl4"]
+offsets = PackedFloat32Array(0.042613637, 0.27272728, 0.5823864, 0.78409094, 0.93465906, 0.97727275)
+colors = PackedColorArray(1, 1, 1, 1, 0.9475009, 1, 0.71841514, 1, 0.99999994, 0.51867217, 0.15787321, 1, 1, 0.16000003, 0.16000003, 1, 0.99999994, 0.51867217, 0.15787321, 1, 0.18, 0.1638, 0.1638, 0.5568628)
+
+[node name="PlayerExplosion" type="CPUParticles2D" unique_id=150226090]
+z_index = 10
+emitting = false
+amount = 1000
+lifetime = 2.0
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 150.0
+initial_velocity_max = 300.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+color_ramp = SubResource("Gradient_44pl4")
+script = ExtResource("1_7unj2")
